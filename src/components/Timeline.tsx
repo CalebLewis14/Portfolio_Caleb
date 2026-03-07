@@ -20,6 +20,20 @@ function Timeline() {
             iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
+            <h3 className="vertical-timeline-element-title">Research-Intern</h3>
+            <h4 className="vertical-timeline-element-subtitle"><a href="https://www.acevin.com" className="black" rel="noopener noreferrer" target="_blank">Acevin Solution</a></h4>
+            <p>
+              Ongoing
+            </p>
+          </VerticalTimelineElement>
+          <VerticalTimelineElement
+            className="vertical-timeline-element--work"
+            contentStyle={{ background: 'white', color: 'rgb(39, 40, 34)' }}
+            contentArrowStyle={{ borderRight: '7px solid  white' }}
+            date="2025 - Present"
+            iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
+            icon={<FontAwesomeIcon icon={faBriefcase} />}
+          >
             <h3 className="vertical-timeline-element-title">Advisor</h3>
             <h4 className="vertical-timeline-element-subtitle">Project Cell, Fr.CRCE</h4>
             <p>
@@ -67,7 +81,7 @@ function Timeline() {
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
             <h3 className="vertical-timeline-element-title">Student-Trainee</h3>
-            <h4 className="vertical-timeline-element-subtitle">Godrej-sponsored Automation and Mechatronics at TATA IIS.</h4>
+            <h4 className="vertical-timeline-element-subtitle"><a href="https://iismumbai.org" className="black" rel="noopener noreferrer" target="_blank">Godrej-sponsored Automation and Mechatronics at TATA IIS.</a></h4>
             <p>
             Completed a 3-week Automation and Mechatronics training at TATA IIS, sponsored by Godrej. I gained hands-on experience in pneumatics, 
             hydraulics, electro-pneumatics, and electro-hydraulics. I learned PLC programming for automation control. 
@@ -84,7 +98,7 @@ function Timeline() {
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
             <h3 className="vertical-timeline-element-title">Internship</h3>
-            <h4 className="vertical-timeline-element-subtitle">Supernova Lighting Industries Kandivali, Mumbai</h4>
+            <h4 className="vertical-timeline-element-subtitle"><a href="https://www.oasisluminaries.com" className="black" rel="noopener noreferrer" target="_blank">Supernova Lighting Industries Kandivali, Mumbai</a></h4>
             <p>
               Built a custom IoT gateway on ESP32 and Raspberry Pi and integrated it into an advanced Smartpole deployment, bridging field devices with centralized databases. Converted prototype code into industrial‑grade embedded software and established reliable RDBMS connectivity for seamless data flow. Engineered Smartpole hardware, designed power distribution with redundancy, and load‑tested the system to ensure stability, safety, and resilience in real‑world conditions.
             </p>
@@ -98,7 +112,7 @@ function Timeline() {
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
             <h3 className="vertical-timeline-element-title">Internship</h3>
-            <h4 className="vertical-timeline-element-subtitle">Supernova Lighting Industries Kandivali, Mumbai</h4>
+            <h4 className="vertical-timeline-element-subtitle"><a href="https://www.oasisluminaries.com" className="black" rel="noopener noreferrer" target="_blank">Supernova Lighting Industries Kandivali, Mumbai</a></h4>
             <p>
             Played a key role in designing, developing, and implementing a fully functional prototype of a Smart Street Lighting Pole, with substantial contributions to its hardware, software, and testing processes.
             </p>

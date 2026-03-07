@@ -3,7 +3,7 @@ import '../assets/styles/skill.scss';
 
 interface SkillProps {
   name: string;
-  rating: number; // Adding a rating property (out of 10)
+  rating: number; 
 }
 
 const skills: SkillProps[] = [
@@ -11,12 +11,9 @@ const skills: SkillProps[] = [
   { name: 'Python', rating: 9 },
   { name: 'HTML', rating: 7 },
   { name: 'CSS', rating: 7 },
-  { name: 'Bootstrap', rating: 7 },
   { name: 'SQL', rating: 7 },
   { name: 'Embedded C', rating: 9 },
   { name: 'Assembly', rating: 9 },
-  { name: 'JavaScript', rating: 6 },
-  { name: 'React', rating: 6 },
   { name: 'PLC Programming', rating: 7 },
 ];
 

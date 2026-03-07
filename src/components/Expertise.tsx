@@ -38,14 +38,13 @@ function Expertise() {
                 <h1>What I do?</h1>
                 <div className="skills-grid">
 
-                    {/* ---------------------- EMBEDDED SYSTEMS ---------------------- */}
                     <div className="skill">
                         <FontAwesomeIcon icon={faMicrochip} size="3x" />
                         <h3>Embedded Systems</h3>
 
                         <p>💥 Embedded Systems, RTOS & FreeRTOS.</p>  
                         <p>💥 Communication Protocols: I2C, SPI, UART.</p>  
-                        <p>💥 Microcontrollers: ESP32, ESP8266, Raspberry Pi, Arduino.</p>  
+                        <p>💥 Microcontrollers: ESP32 Series, Raspberry Pi, Jetson Nano.</p>  
                         <p>💥 Sensors, Actuators & Signal Conditioning.</p>  
 
                         <div className="flex-chips">
@@ -74,7 +73,6 @@ function Expertise() {
                     </div>
 
 
-                    {/* ---------------------- ELECTRONICS ---------------------- */}
                     <div className="skill">
                         <FontAwesomeIcon icon={faLightbulb} size="3x" />
                         <h3>Analog and Digital Electronics</h3>
